@@ -1,5 +1,4 @@
-.Heading 1
-[%collapsible]
-====
-. [[Home|Home]]
-====
+## Getting Started
+- [[Home]]
+- [[Installation]]
+- [[Extracting Assets]]
