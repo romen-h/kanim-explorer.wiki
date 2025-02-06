@@ -13,5 +13,5 @@
 - [[Kanim File Format]]
 - [[Game Quirks & Bugs]]
 - [[Spriter SCML Conversion]]
-- [[Splitting and Merging Sprites]]
+- [[Splitting the Texture Atlas]]
 - [[Duplicating Symbols]]
