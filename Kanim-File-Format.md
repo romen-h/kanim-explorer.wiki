@@ -11,6 +11,7 @@ This is the file that contains all of the sprite data for the Printing Pod.
 #### hqbase_anim.bytes
 This is the file that contains all of the animations for the Printing Pod. (i.e. Keyframes)
 
+
 The name for an animation does not always match the name you see in the game, so it will be very useful to extract all of the game's textures at once to allow visual searching through the graphics.
 
 You can find the texture files for all of the animations in the `<Extracted Assets>/Texture2D` folder.
