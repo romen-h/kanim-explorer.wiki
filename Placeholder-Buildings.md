@@ -12,6 +12,9 @@ Kanim Explorer can generate placeholder files for buildings with a few easy step
 <br><br>
 
 ### 3. You can now copy the 3 kanim files into your mod assets folder.
+- `SuperDuperGenerator_0.png`
+- `SuperDuperGenerator_anim.bytes`
+- `SuperDuperGenerator_build.bytes`
 <img src="https://github.com/user-attachments/assets/a58175df-b075-4b46-9af3-8ef3cfc7a195" height=400/>
 <br><br>
 
