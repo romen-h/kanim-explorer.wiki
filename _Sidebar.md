@@ -13,6 +13,5 @@
 - [[Kanim File Format]]
 - [[Game Quirks & Bugs]]
 - [[Spriter SCML Conversion]]
-- [[Flags]]
 - [[Splitting and Merging Sprites]]
 - [[Duplicating Symbols]]
