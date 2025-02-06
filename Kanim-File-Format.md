@@ -9,7 +9,7 @@ The file prefix for the Conveyor Loader is `conveyorin`.
 Here is the `conveyorin_0.png` texture from the game assets.  
 All of the graphics needed for the Conveyor Loader are stored in this texture.
 
-![image](wiki/images/Kanim File Format/conveyorin_0.png)
+[[https://github.com/romen-h/kanim-explorer/blob/main/wiki/images/Kanim File Format/conveyorin_0.png]]
 
 ### The Build File
 
@@ -30,14 +30,14 @@ These fully named sprites with a **numeric index** are called **Frames** (like a
 Here are the sprites that you get by cutting up the texture into the **Frames** defined in the `conveyorin_build.bytes` file:
 | body_0 | opening_0 | place_0 | ui_0 |
 |--------|-----------|---------|------|
-|![image](wiki/images/Kanim File Format/body_0.png)|![image](wiki/images/Kanim File Format/opening_0.png)|![image](wiki/images/Kanim File Format/place_0.png)|![image](wiki/images/Kanim File Format/ui_0.png)|
+|[[https://github.com/romen-h/kanim-explorer/blob/main/wiki/images/Kanim File Format/body_0.png]]|[[https://github.com/romen-h/kanim-explorer/blob/main/wiki/images/Kanim File Format/opening_0.png]]|[[https://github.com/romen-h/kanim-explorer/blob/main/wiki/images/Kanim File Format/place_0.png]]|[[https://github.com/romen-h/kanim-explorer/blob/main/wiki/images/Kanim File Format/ui_0.png]]|
 
 Some of the **Symbols** in a build file will have multiple **Frames** like this:
 | opening_0 | opening_1 | opening_2 |
 |-------------|-------------|-------------|
 | Symbol: `opening` | Symbol: `opening` | Symbol: `opening` |
 | Index: 0 | Index: 1 | Index: 2 |
-|![image](wiki/images/Kanim File Format/opening_0.png)|![image](wiki/images/Kanim File Format/opening_1.png)|![image](wiki/images/Kanim File Format/opening_2.png)|
+|[[https://github.com/romen-h/kanim-explorer/blob/main/wiki/images/Kanim File Format/opening_0.png]]|[[https://github.com/romen-h/kanim-explorer/blob/main/wiki/images/Kanim File Format/opening_1.png]]|[[https://github.com/romen-h/kanim-explorer/blob/main/wiki/images/Kanim File Format/opening_2.png]]|
 
 Generally a **Symbol** that has multiple **Frames** is used to group all of the sprites that will be swapped during an animation. So in the case of the Conveyor Loader, you can see the yellow light has an On (Index 1) and Off (Index 2) sprite under the symbol named `opening`. This will be important to remember for later when we look at how the animation data makes the sprite blink.
 
