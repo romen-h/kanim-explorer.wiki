@@ -1,3 +1,5 @@
+## The Files
+
 Klei uses a proprietary file format to store data about their sprites and animations. Normally this data is contained in a set of three files that make up a kanim. These files all share a common prefix, such as "hqbase" which is the name of the kanim for the Printing Pod.
 
 An example of a complete set of animation files:
@@ -15,8 +17,7 @@ You can find the texture files for all of the animations in the `<Extracted Asse
 
 The build.bytes and anim.bytes files that go with the texture will be located in the `<Extracted Assets>/TextAsset` folder.
 
-This page breaks down each of the files that make up a kanim using the **Conveyor Loader** as an example.
-
+This page breaks down each of the files that make up a kanim using the **Conveyor Loader** as an example.  
 The file prefix for the Conveyor Loader is `conveyorin`.
 
 ### The Texture Atlas
