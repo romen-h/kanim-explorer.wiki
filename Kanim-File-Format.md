@@ -1,6 +1,4 @@
-## Kanim Format
-
-This section breaks down each of the files that make up a kanim using the **Conveyor Loader** as an example.
+This page breaks down each of the files that make up a kanim using the **Conveyor Loader** as an example.
 
 The file prefix for the Conveyor Loader is `conveyorin`.
 
