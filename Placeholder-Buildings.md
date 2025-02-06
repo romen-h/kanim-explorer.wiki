@@ -19,7 +19,7 @@ Kanim Explorer can generate placeholder files for buildings with a few easy step
 <br><br>
 
 This wizard generates a building compatible kanim with the following 1-frame animations:
-- ui
-- place
-- on
-- off
+- ui (blue square)
+- place (white outline rectangle)
+- on (green rectangle)
+- off (red rectangle)
