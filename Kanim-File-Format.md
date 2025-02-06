@@ -1,5 +1,3 @@
-## The Files
-
 Klei uses a proprietary file format to store data about their sprites and animations. Normally this data is contained in a set of three files that make up a kanim. These files all share a common prefix, such as "hqbase" which is the name of the kanim for the Printing Pod.
 
 An example of a complete set of animation files:
