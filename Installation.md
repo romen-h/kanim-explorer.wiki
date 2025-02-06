@@ -1,7 +1,8 @@
 ## System Requirements
 - 64-Bit Windows
 - .NET 8.0
-- A graphics card that supports OpenGL 3.3+
+- A graphics card that supports OpenGL 3.3+  
+(Pretty much every one does these days.)
 
 ## Download
 You can download the latest build from the top of this page:  
