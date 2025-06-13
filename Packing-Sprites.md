@@ -9,3 +9,5 @@ For every file that fits this pattern, a symbol with `symbolname` will be added 
 
 The wizard does not generate any animations, so this tool is currently just useful for making symbol overrides.  
 You can use the "Save Blank Anim.bytes" menu item to save an anim file to go with the generated build and texture files.
+
+If you are making overrides for dupe outfits/accessories, then you will still need to ensure pivots are correct for all of the symbols & frames generated after using the wizard. Re-open the kanim files with Kanim Explorer and edit the pivots from the textbox for each frame.
